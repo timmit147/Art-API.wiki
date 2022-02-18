@@ -9,11 +9,13 @@ Ik had als idee om een mobiele app te maken waarbij je door verschillenden kunst
 ### Werkende app
 1. Data ophalen van API en kijken wat je kan doen
 2. Schetsen van concept
-3. Swipen van door verschillende kunst
-4. Titel en beschrijving tonen van kunst
+4. Schetsen van user flow in een Wireflow
+5. Schetsen vertalen naar html, css en javascript
+6. Swipen door verschillende kunst
+7. Titel en beschrijving tonen van kunst
 
 ### App verbeteren
-5. Filteren op kunstenaar
-6. Filteren op datum
-7. Downloaden van afbeelding als achtergrond
-8. Delen van kunst
+8. Filteren op kunstenaar
+9. Filteren op datum
+10. Downloaden van afbeelding als achtergrond
+11. Delen van kunst
