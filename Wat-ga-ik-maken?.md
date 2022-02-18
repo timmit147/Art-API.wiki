@@ -7,15 +7,16 @@ Ik had als idee om een mobiele app te maken waarbij je door verschillenden kunst
 ## Stappen plan
 
 ### Werkende app
-1. Data ophalen van API en kijken wat je kan doen
+1. Data ophalen van API
+2. Kijken wat de API kan
 2. Schetsen van concept
 4. Schetsen van user flow in een Wireflow
-5. Schetsen vertalen naar html, css en javascript
-6. Swipen door verschillende kunst
-7. Titel en beschrijving tonen van kunst
+5. Schetsen opdelen in HTML, CSS en javascript
+6. Slider maken met API data
+7. Titel en beschrijving tonen
 
 ### App verbeteren
-8. Filteren op kunstenaar
-9. Filteren op datum
-10. Downloaden van afbeelding als achtergrond
-11. Delen van kunst
+8. Kunstenaar filter toevoegen
+9. Datum filter toevoegen
+10. Afbeeldingen kunnen downloaden
+11. Kunst kunnen delen in Whatsapp
